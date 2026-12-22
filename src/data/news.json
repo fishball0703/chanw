@@ -2609,12 +2609,5 @@
 		"source": "Anthropic News",
 		"date": "2026-09-28T03:21:25.000Z",
 		"group": "labs"
-	},
-	{
-		"title": "DeepMind 为 Private AI Compute 引入服务端私有内存",
-		"url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
-		"source": "DeepMind",
-		"date": "2026-09-23T16:00:57.674Z",
-		"group": "labs"
 	}
 ]
