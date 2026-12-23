@@ -1,6 +1,20 @@
 {
-  "fetchedAt": "2026-12-23T04:03:34.742Z",
+  "fetchedAt": "2026-12-23T12:53:54.285Z",
   "items": [
+    {
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "id": "59e10fb28537633e",
+      "title": "OpenAI 分享研究加速内部视角",
+      "url": "https://openai.com/index/research-acceleration-view-inside-openai/",
+      "summary": "",
+      "category": "其他",
+      "publishedAt": "2026-12-23T07:59:37.439Z",
+      "discoveredAt": "2026-10-13T22:06:17.452Z",
+      "originalTitle": "Research Acceleration View Inside Openai",
+      "score": 3,
+      "cn": "OpenAI 发布了一份关于研究加速的内部视角报告，回顾了其研究流程中推动效率提升的关键做法，包括团队协作、迭代节奏以及计算资源调度等方面。报告没有披露全新模型或算法，但展示了 OpenAI 在快速迭代前沿技术时的组织方法论，对关注 AI 研究运作模式的读者有一定参考价值。这类内部视角通常能反映实验室在追求速度时对工程与科研平衡的取舍。"
+    },
     {
       "source": "openai",
       "sourceName": "OpenAI",
@@ -280,20 +294,6 @@
       "originalTitle": "Hierarchical Text Conditional Image Generation With Clip Latents",
       "score": 5,
       "cn": "OpenAI 提出一种层级式层级文本条件图像生成方法，利用 CLIP 图像表征作为潜变量，在扩散模型中实现从粗到细的生成过程。该方法先以文本描述生成 CLIP 图像嵌入，再以此为条件生成高分辨率图像，使得生成结果在语义对齐和细节丰富度上取得显著提升。这项工作将 CLIP 的跨模态理解能力嵌入扩散模型的生成管道，为文本驱动的图像创作提供了新范式。"
-    },
-    {
-      "source": "openai",
-      "sourceName": "OpenAI",
-      "id": "59e10fb28537633e",
-      "title": "OpenAI 分享研究加速内部视角",
-      "url": "https://openai.com/index/research-acceleration-view-inside-openai/",
-      "summary": "",
-      "category": "其他",
-      "publishedAt": "2026-12-22T19:02:14.765Z",
-      "discoveredAt": "2026-10-13T22:06:17.452Z",
-      "originalTitle": "Research Acceleration View Inside Openai",
-      "score": 3,
-      "cn": "OpenAI 发布了一份关于研究加速的内部视角报告，回顾了其研究流程中推动效率提升的关键做法，包括团队协作、迭代节奏以及计算资源调度等方面。报告没有披露全新模型或算法，但展示了 OpenAI 在快速迭代前沿技术时的组织方法论，对关注 AI 研究运作模式的读者有一定参考价值。这类内部视角通常能反映实验室在追求速度时对工程与科研平衡的取舍。"
     },
     {
       "source": "openai",
