@@ -2154,12 +2154,5 @@
 		"source": "DeepMind",
 		"date": "2026-09-30T15:00:00.000Z",
 		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布对开放权重模型的立场声明",
-		"url": "https://www.anthropic.com/news/position-open-weights-models",
-		"source": "Anthropic News",
-		"date": "2026-09-30T04:11:13.000Z",
-		"group": "labs"
 	}
 ]
