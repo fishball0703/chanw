@@ -2140,19 +2140,5 @@
 		"source": "NVIDIA",
 		"date": "2026-09-30T23:34:33.000Z",
 		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 发布 AI Security Agent Stack",
-		"url": "https://blogs.nvidia.com/blog/ai-security-agent-stack/",
-		"source": "NVIDIA",
-		"date": "2026-09-30T15:07:18.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "DeepMind 发布 SynthID Bio 蛋白质水印技术",
-		"url": "https://deepmind.google/blog/introducing-synthid-bio/",
-		"source": "DeepMind",
-		"date": "2026-09-30T15:00:00.000Z",
-		"group": "labs"
 	}
 ]
