@@ -2161,26 +2161,5 @@
 		"source": "Anthropic News",
 		"date": "2026-09-30T04:11:13.000Z",
 		"group": "labs"
-	},
-	{
-		"title": "Anthropic 发布 Claude Tag",
-		"url": "https://www.anthropic.com/news/introducing-claude-tag",
-		"source": "Anthropic News",
-		"date": "2026-09-29T21:51:43.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 在 Microsoft Foundry 上线 Claude",
-		"url": "https://www.anthropic.com/news/claude-in-microsoft-foundry",
-		"source": "Anthropic News",
-		"date": "2026-09-29T21:51:43.000Z",
-		"group": "labs"
-	},
-	{
-		"title": "Anthropic 推出 Claude Pro 订阅服务",
-		"url": "https://www.anthropic.com/news/claude-pro",
-		"source": "Anthropic News",
-		"date": "2026-09-29T21:51:43.000Z",
-		"group": "labs"
 	}
 ]
