@@ -2126,12 +2126,5 @@
 		"source": "NVIDIA",
 		"date": "2026-10-05T19:28:28.000Z",
 		"group": "labs"
-	},
-	{
-		"title": "NVIDIA 为 OpenAI GPT-6 Astra 提供 GPU 算力支持",
-		"url": "https://blogs.nvidia.com/blog/gpus-openai-gpt-6-astra-ultrafast/",
-		"source": "NVIDIA",
-		"date": "2026-10-01T23:44:13.000Z",
-		"group": "labs"
 	}
 ]
